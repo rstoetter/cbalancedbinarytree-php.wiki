@@ -13,12 +13,10 @@ The repository rstoetter\\cbalancedbinarytree-php implements the class cBalanced
 
 - The repository consists of
 
-  - The class **cBalancedBinaryTreeNode** which represents a node in the tree
-  -- here is the [public Api reference](md-files.usr/rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode)
-  -- if you need access to protected members of the class here is the [Dev Api reference](md-files.dev/rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode)
-  - The class **cBalancedBinaryTree** which implements a balanced binary tree
-  -- here is the [public Api reference](md-files.usr/rstoetter-cbalancedbinarytree-cBalancedBinaryTree)
-  -- if you need access to protected members of the class here is the [Dev Api reference](md-files.dev/rstoetter-cbalancedbinarytree-cBalancedBinaryTree)
+  - The class **[cBalancedBinaryTreeNode](rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode)** which represents a node in the tree
+
+  - The class **[cBalancedBinaryTree](rstoetter-cbalancedbinarytree-cBalancedBinaryTree)** which implements a balanced binary search tree
+
 <!---
   - The class **[cSqlStatement](rstoetter-cSqlStatement-cSqlStatement)** to construct SQL Statements
 -->
@@ -111,10 +109,11 @@ _____
 ## The API documentation
 
 - If you want to use the repository cbalancedbinarytree-php in your projects, then use the reference:
-  [[md-files.usr/ApiIndex]]
+  [[ApiIndex]]
+
 - If you want to use protected methods and member variables of the classes
   of the repository cbalancedbinarytree-php in your projects, then use the reference:
-[[md-files.dev/DevApiIndex]]
+[[DevApiIndex]]
 
 _____
 
