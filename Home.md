@@ -5,7 +5,7 @@ The repository rstoetter\\cbalancedbinarytree-php implements the class cBalanced
 
 ## Documentation:
 
-[[English documentation]]
+see the [[English documentation]] in order to explore the classes
 
 ## History
 
