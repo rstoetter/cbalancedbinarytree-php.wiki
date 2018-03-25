@@ -44,7 +44,7 @@ Normally you subclass your own class from cBalancedBinaryTreeNode, which will co
 
 }  // class cMyTreeData
 
-class cMyTreeNode extends \\rstoetter\\cbalancedbinarytree\\cBalancedBinaryTreeNode {
+class cMyTreeNode extends \rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode {
 
     function __construct( string $data_1, int $data_2 ){
 
