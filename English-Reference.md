@@ -12,6 +12,12 @@ The repository rstoetter\\cbalancedbinarytree-php implements the class cBalanced
 ## overview
 
 - The repository consists of
+
+  - The class **[cBalancedBinaryTreeNode](rstoetter-cBalancedBinaryTreeNode-cBalancedBinaryTreeNode)**
+which represents a node in the tree
+  - The class **[cBalancedBinaryTree](rstoetter-cBalancedBinaryTree-cBalancedBinaryTree)**
+which implements a balanced binary tree
+
 <!---
   - The class **[cSqlStatement](rstoetter-cSqlStatement-cSqlStatement)** to construct SQL Statements
 -->
