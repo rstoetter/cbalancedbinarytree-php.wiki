@@ -1,0 +1,1 @@
+This wiki page is part of the documentation of the github repository [cbalancedbinarytree-php](https://github.com/rstoetter/cbalancedbinarytree-php)
