@@ -80,19 +80,31 @@ class cMyTreeNode extends \\rstoetter\\cbalancedbinarytree\\cBalancedBinaryTreeN
 *   protected [cBalancedBinaryTreeNode::$m_data](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::$m_data)
 
 
+
+
 *   protected [cBalancedBinaryTreeNode::$m_key](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::$m_key)
+
+
 
 
 *   protected [cBalancedBinaryTreeNode::$m_left](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::$m_left)
 
 
+
+
 *   protected [cBalancedBinaryTreeNode::$m_parent](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::$m_parent)
+
+
 
 
 *   protected [cBalancedBinaryTreeNode::$m_right](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::$m_right)
 
 
+
+
 *   static  public [cBalancedBinaryTreeNode::$m_version](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::$m_version)
+
+
 
 
 
