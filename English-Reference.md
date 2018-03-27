@@ -124,12 +124,13 @@ _____
 ## The API documentation
 
 - If you want to use the repository cbalancedbinarytree-php in your projects, then use the reference:
-  [[ApiIndex]]
+  [[pub-rstoetter-cbalancedbinarytree--index]]
 
 - If you want to use protected methods and member variables of the classes
   of the repository cbalancedbinarytree-php in your projects, then use the reference:
-[[DevApiIndex]]
+[[dev-rstoetter-cbalancedbinarytree--index]]
 
 _____
 
 
+ 
