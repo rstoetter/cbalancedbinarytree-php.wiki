@@ -170,96 +170,86 @@ class cMyTree extends \rstoetter\cbalancedbinarytree\cBalancedBinaryTree {
 
 
 
+
 ## methods of class cBalancedBinaryTree
 -------
 
 
-* [cBalancedBinaryTree::InsertNode()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::InsertNode())
+    * [cBalancedBinaryTree::InsertNode()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::InsertNode())
 
-```
+    ```
       public  mixed rstoetter\cbalancedbinarytree\cBalancedBinaryTree::InsertNode(\rstoetter\cbalancedbinarytree\cBalancedBinaryTree $new_node)
 ```
+    
 
 
+    * [cBalancedBinaryTree::RebalanceTree()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::RebalanceTree())
 
-
-* [cBalancedBinaryTree::RebalanceTree()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::RebalanceTree())
-
-```
+    ```
       public  mixed rstoetter\cbalancedbinarytree\cBalancedBinaryTree::RebalanceTree()
 ```
+    
 
 
+    * [cBalancedBinaryTree::SearchByKey()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::SearchByKey())
 
-
-* [cBalancedBinaryTree::SearchByKey()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::SearchByKey())
-
-```
+    ```
       public  \rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode|boolean rstoetter\cbalancedbinarytree\cBalancedBinaryTree::SearchByKey(\rstoetter\cbalancedbinarytree\typo $key)
 ```
+    
 
 
-
-
-* [cBalancedBinaryTree::_ClearTree()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::_ClearTree())
+    * [cBalancedBinaryTree::_ClearTree()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::_ClearTree())
 
 ```
       protected  mixed rstoetter\cbalancedbinarytree\cBalancedBinaryTree::_ClearTree()
 ```
+    
 
 
-
-
-* [cBalancedBinaryTree::_GetAryLeftRootRight()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::_GetAryLeftRootRight())
+    * [cBalancedBinaryTree::_GetAryLeftRootRight()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::_GetAryLeftRootRight())
 
 ```
       private  array rstoetter\cbalancedbinarytree\cBalancedBinaryTree::_GetAryLeftRootRight(\rstoetter\cbalancedbinarytree\cBalancedBinaryTree $tree)
 ```
+    
 
-
-
-
-* [cBalancedBinaryTree::_InsertNode()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::_InsertNode())
+    * [cBalancedBinaryTree::_InsertNode()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::_InsertNode())
 
 ```
       protected  mixed rstoetter\cbalancedbinarytree\cBalancedBinaryTree::_InsertNode(\rstoetter\cbalancedbinarytree\type $new_node, \rstoetter\cbalancedbinarytree\type|null $root_node)
 ```
+    
 
 
-
-
-* [cBalancedBinaryTree::_PrintTree()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::_PrintTree())
+    * [cBalancedBinaryTree::_PrintTree()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::_PrintTree())
 
 ```
       protected  string rstoetter\cbalancedbinarytree\cBalancedBinaryTree::_PrintTree(\rstoetter\cbalancedbinarytree\cBalancedBinaryTree|null $tree)
 ```
+    
 
 
+    * [cBalancedBinaryTree::_RebalanceTree()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::_RebalanceTree())
 
-
-* [cBalancedBinaryTree::_RebalanceTree()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::_RebalanceTree())
-
-```
+    ```
       public  mixed rstoetter\cbalancedbinarytree\cBalancedBinaryTree::_RebalanceTree(\rstoetter\cbalancedbinarytree\cBalancedBinaryTree $tree)
 ```
+    
 
 
-
-
-* [cBalancedBinaryTree::_SearchByKey()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::_SearchByKey())
+    * [cBalancedBinaryTree::_SearchByKey()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::_SearchByKey())
 
 ```
       protected  \rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode|boolean rstoetter\cbalancedbinarytree\cBalancedBinaryTree::_SearchByKey(\rstoetter\cbalancedbinarytree\type $key, \rstoetter\cbalancedbinarytree\type $tree)
 ```
+    
 
 
+    * [cBalancedBinaryTree::__toString()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::__toString())
 
-
-* [cBalancedBinaryTree::__toString()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::__toString())
-
-```
+    ```
       public  string rstoetter\cbalancedbinarytree\cBalancedBinaryTree::__toString()
 ```
-
-
+    
 

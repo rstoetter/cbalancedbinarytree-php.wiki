@@ -108,123 +108,111 @@ class cMyTreeNode extends \\rstoetter\\cbalancedbinarytree\\cBalancedBinaryTreeN
 
 
 
+
 ## methods of class cBalancedBinaryTreeNode
 -------
 
 
-* [cBalancedBinaryTreeNode::ClearData()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::ClearData())
+    * [cBalancedBinaryTreeNode::ClearData()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::ClearData())
 
-```
+    ```
       public  mixed rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode::ClearData()
 ```
+    
 
 
+    * [cBalancedBinaryTreeNode::GetData()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::GetData())
 
-
-* [cBalancedBinaryTreeNode::GetData()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::GetData())
-
-```
+    ```
       public  \rstoetter\cbalancedbinarytree\the rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode::GetData()
 ```
+    
 
 
+    * [cBalancedBinaryTreeNode::GetKey()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::GetKey())
 
-
-* [cBalancedBinaryTreeNode::GetKey()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::GetKey())
-
-```
+    ```
       public  \rstoetter\cbalancedbinarytree\the rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode::GetKey()
 ```
+    
 
 
+    * [cBalancedBinaryTreeNode::GetLeft()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::GetLeft())
 
-
-* [cBalancedBinaryTreeNode::GetLeft()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::GetLeft())
-
-```
+    ```
       public  \rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode|null rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode::GetLeft()
 ```
+    
 
 
+    * [cBalancedBinaryTreeNode::GetParent()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::GetParent())
 
-
-* [cBalancedBinaryTreeNode::GetParent()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::GetParent())
-
-```
+    ```
       public  \rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode|null rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode::GetParent()
 ```
+    
 
 
+    * [cBalancedBinaryTreeNode::GetRight()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::GetRight())
 
-
-* [cBalancedBinaryTreeNode::GetRight()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::GetRight())
-
-```
+    ```
       public  \rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode|null rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode::GetRight()
 ```
+    
 
 
+    * [cBalancedBinaryTreeNode::SetData()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::SetData())
 
-
-* [cBalancedBinaryTreeNode::SetData()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::SetData())
-
-```
+    ```
       public  mixed rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode::SetData($data)
 ```
+    
 
 
+    * [cBalancedBinaryTreeNode::SetKey()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::SetKey())
 
-
-* [cBalancedBinaryTreeNode::SetKey()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::SetKey())
-
-```
+    ```
       public  mixed rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode::SetKey(\rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode|null $key)
 ```
+    
 
 
+    * [cBalancedBinaryTreeNode::SetLeft()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::SetLeft())
 
-
-* [cBalancedBinaryTreeNode::SetLeft()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::SetLeft())
-
-```
+    ```
       public  mixed rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode::SetLeft(\rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode|null $left)
 ```
+    
 
 
+    * [cBalancedBinaryTreeNode::SetParent()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::SetParent())
 
-
-* [cBalancedBinaryTreeNode::SetParent()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::SetParent())
-
-```
+    ```
       public  mixed rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode::SetParent(\rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode|null $parent)
 ```
+    
 
 
+    * [cBalancedBinaryTreeNode::SetRight()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::SetRight())
 
-
-* [cBalancedBinaryTreeNode::SetRight()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::SetRight())
-
-```
+    ```
       public  mixed rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode::SetRight(\rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode|null $right)
 ```
+    
 
 
+    * [cBalancedBinaryTreeNode::__construct()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::__construct())
 
-
-* [cBalancedBinaryTreeNode::__construct()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::__construct())
-
-```
+    ```
       public  \rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode::__construct($key, $data)
 ```
+    
 
 
+    * [cBalancedBinaryTreeNode::__toString()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::__toString())
 
-
-* [cBalancedBinaryTreeNode::__toString()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode::__toString())
-
-```
+    ```
       public  string rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode::__toString()
 ```
-
-
+    
 
