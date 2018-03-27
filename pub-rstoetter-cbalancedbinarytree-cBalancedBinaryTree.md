@@ -6,8 +6,6 @@ rstoetter\cbalancedbinarytree\cBalancedBinaryTree - of API Reference pub
 * Namespace: rstoetter\cbalancedbinarytree
 
 
-
-
 ## description
 
 The class cBalancedBinaryTree implements a balanced binary tree, which manages nodes of the type cBalancedBinaryTreeNode
@@ -152,78 +150,28 @@ class cMyTree extends \rstoetter\cbalancedbinarytree\cBalancedBinaryTree {
 
 
 
-
-
 ## properties of class cBalancedBinaryTree
 ----------
 
 
-
-
-
-
-
 *   static  public [cBalancedBinaryTree::$m_version](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::$m_version)
-
-
-
-
-
 
 ## methods of class cBalancedBinaryTree
 -------
 
-
-    * [cBalancedBinaryTree::InsertNode()](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::InsertNode())
-
-    ```
+* [cBalancedBinaryTree::InsertNode()](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::InsertNode())
+```
       public  mixed rstoetter\cbalancedbinarytree\cBalancedBinaryTree::InsertNode(\rstoetter\cbalancedbinarytree\cBalancedBinaryTree $new_node)
 ```
-    
-
-
-    * [cBalancedBinaryTree::RebalanceTree()](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::RebalanceTree())
-
-    ```
+* [cBalancedBinaryTree::RebalanceTree()](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::RebalanceTree())
+```
       public  mixed rstoetter\cbalancedbinarytree\cBalancedBinaryTree::RebalanceTree()
 ```
-    
-
-
-    * [cBalancedBinaryTree::SearchByKey()](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::SearchByKey())
-
-    ```
+* [cBalancedBinaryTree::SearchByKey()](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::SearchByKey())
+```
       public  \rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode|boolean rstoetter\cbalancedbinarytree\cBalancedBinaryTree::SearchByKey(\rstoetter\cbalancedbinarytree\typo $key)
 ```
-    
-
-
-    
-
-
-    
-
-    
-
-
-    
-
-
-    * [cBalancedBinaryTree::_RebalanceTree()](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::_RebalanceTree())
-
-    ```
-      public  mixed rstoetter\cbalancedbinarytree\cBalancedBinaryTree::_RebalanceTree(\rstoetter\cbalancedbinarytree\cBalancedBinaryTree $tree)
+* [cBalancedBinaryTree::__toString()](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::__toString())
 ```
-    
-
-
-    
-
-
-    * [cBalancedBinaryTree::__toString()](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::__toString())
-
-    ```
       public  string rstoetter\cbalancedbinarytree\cBalancedBinaryTree::__toString()
 ```
-    
-

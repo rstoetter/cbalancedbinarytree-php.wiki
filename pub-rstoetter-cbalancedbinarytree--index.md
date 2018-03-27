@@ -1,8 +1,8 @@
 API Index
 =========
 
-    <p><i>This API Index shows no protected components</i></p>
-    <p><i>This API Index shows no private components</i></p>
+    *This API Index shows no protected components*
+    *This API Index shows no private components*
 
 * rstoetter
     * rstoetter\cbalancedbinarytree

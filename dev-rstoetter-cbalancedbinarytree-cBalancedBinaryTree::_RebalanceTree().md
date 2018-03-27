@@ -1,7 +1,7 @@
 Method _RebalanceTree( )  - of API Reference dev
 -----
 ```
- public   mixed rstoetter\cbalancedbinarytree\cBalancedBinaryTree::_RebalanceTree(\rstoetter\cbalancedbinarytree\cBalancedBinaryTree $tree)
+ protected   mixed rstoetter\cbalancedbinarytree\cBalancedBinaryTree::_RebalanceTree(\rstoetter\cbalancedbinarytree\cBalancedBinaryTree $tree)
 ```
 * Namespace : rstoetter\cbalancedbinarytree
 * Class name: [cBalancedBinaryTree](devcBalancedBinaryTree)
