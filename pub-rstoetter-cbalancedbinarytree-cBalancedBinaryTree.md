@@ -159,10 +159,10 @@ class cMyTree extends \rstoetter\cbalancedbinarytree\cBalancedBinaryTree {
 
 
 
-*   protected [[cBalancedBinaryTree::$m_root]](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::$m_root)
+*   protected [cBalancedBinaryTree::$m_root](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::$m_root)
 
 
-*   static  public [[cBalancedBinaryTree::$m_version]](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::$m_version)
+*   static  public [cBalancedBinaryTree::$m_version](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::$m_version)
 
 
 
