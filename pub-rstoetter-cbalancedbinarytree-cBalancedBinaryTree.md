@@ -154,24 +154,24 @@ class cMyTree extends \rstoetter\cbalancedbinarytree\cBalancedBinaryTree {
 ----------
 
 
-*   static  public [cBalancedBinaryTree::$m_version](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::$m_version)
+*   static  public [cBalancedBinaryTree::$m_version](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTree%3A%3A%24m_version)
 
 ## methods of class cBalancedBinaryTree
 -------
 
-* [cBalancedBinaryTree::InsertNode()](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::InsertNode())
+* [cBalancedBinaryTree::InsertNode()](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTree%3A%3AInsertNode())
 ```
       public  mixed rstoetter\cbalancedbinarytree\cBalancedBinaryTree::InsertNode(\rstoetter\cbalancedbinarytree\cBalancedBinaryTree $new_node)
 ```
-* [cBalancedBinaryTree::RebalanceTree()](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::RebalanceTree())
+* [cBalancedBinaryTree::RebalanceTree()](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTree%3A%3ARebalanceTree())
 ```
       public  mixed rstoetter\cbalancedbinarytree\cBalancedBinaryTree::RebalanceTree()
 ```
-* [cBalancedBinaryTree::SearchByKey()](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::SearchByKey())
+* [cBalancedBinaryTree::SearchByKey()](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTree%3A%3ASearchByKey())
 ```
       public  \rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode|boolean rstoetter\cbalancedbinarytree\cBalancedBinaryTree::SearchByKey(\rstoetter\cbalancedbinarytree\typo $key)
 ```
-* [cBalancedBinaryTree::__toString()](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::__toString())
+* [cBalancedBinaryTree::__toString()](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTree%3A%3A__toString())
 ```
       public  string rstoetter\cbalancedbinarytree\cBalancedBinaryTree::__toString()
 ```
