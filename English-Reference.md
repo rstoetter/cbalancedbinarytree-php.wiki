@@ -9,13 +9,28 @@ The repository rstoetter\\cbalancedbinarytree-php implements the class cBalanced
 
 - The namespace of the classes is **rstoetter\\cbalancedbinarytree-php**.
 
-## overview
+## The API for those, who want to use the classes in their code
+
+  - the classes are listed in the **[Api Index](pub-rstoetter-cbalancedbinarytree--index)**
 
 - The repository consists of
 
-  - The class **[cBalancedBinaryTreeNode](rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode)** which represents a node in the tree
+  - The class **[cBalancedBinaryTreeNode](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode)** which represents a node in the tree
 
-  - The class **[cBalancedBinaryTree](rstoetter-cbalancedbinarytree-cBalancedBinaryTree)** which implements a balanced binary search tree
+  - The class **[cBalancedBinaryTree](pub-rstoetter-cbalancedbinarytree-cBalancedBinaryTree)** which implements a balanced binary search tree
+
+## The Dev API for developers, who want to add features to the classes or to subclass the classes
+
+  - the classes are listed in the **[Developers Api Index](dev-rstoetter-cbalancedbinarytree--index)**
+
+- The repository consists of
+
+  - The class **[cBalancedBinaryTreeNode](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode)** which represents a node in the tree
+
+  - The class **[cBalancedBinaryTree](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree)** which implements a balanced binary search tree
+
+
+
 
 <!---
   - The class **[cSqlStatement](rstoetter-cSqlStatement-cSqlStatement)** to construct SQL Statements

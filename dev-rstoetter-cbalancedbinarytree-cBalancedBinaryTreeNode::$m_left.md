@@ -1,0 +1,16 @@
+Property $m_left  - of API Reference dev
+===============
+    protected \rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode $m_left = null
+
+* Namespace : rstoetter\cbalancedbinarytree
+* Class name: [cBalancedBinaryTreeNode](devcBalancedBinaryTreeNode)
+* This property is defined by the class rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode
+
+A pointer to the left tree node after the actual node
+
+
+
+
+
+
+
