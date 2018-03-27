@@ -159,10 +159,10 @@ class cMyTree extends \rstoetter\cbalancedbinarytree\cBalancedBinaryTree {
 
 
 
-*   protected [[cBalancedBinaryTree::$m_root]](devcBalancedBinaryTree::$m_root)
+*   protected [[cBalancedBinaryTree::$m_root]](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::$m_root)
 
 
-*   static  public [[cBalancedBinaryTree::$m_version]](devcBalancedBinaryTree::$m_version)
+*   static  public [[cBalancedBinaryTree::$m_version]](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::$m_version)
 
 
 
@@ -170,7 +170,7 @@ class cMyTree extends \rstoetter\cbalancedbinarytree\cBalancedBinaryTree {
 -------
 
 
-* [cBalancedBinaryTree::InsertNode()](devcBalancedBinaryTree::InsertNode())
+* [cBalancedBinaryTree::InsertNode()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::InsertNode())
 
 ```
       public  mixed rstoetter\cbalancedbinarytree\cBalancedBinaryTree::InsertNode(\rstoetter\cbalancedbinarytree\cBalancedBinaryTree $new_node)
@@ -179,7 +179,7 @@ class cMyTree extends \rstoetter\cbalancedbinarytree\cBalancedBinaryTree {
 
 
 
-* [cBalancedBinaryTree::RebalanceTree()](devcBalancedBinaryTree::RebalanceTree())
+* [cBalancedBinaryTree::RebalanceTree()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::RebalanceTree())
 
 ```
       public  mixed rstoetter\cbalancedbinarytree\cBalancedBinaryTree::RebalanceTree()
@@ -188,7 +188,7 @@ class cMyTree extends \rstoetter\cbalancedbinarytree\cBalancedBinaryTree {
 
 
 
-* [cBalancedBinaryTree::SearchByKey()](devcBalancedBinaryTree::SearchByKey())
+* [cBalancedBinaryTree::SearchByKey()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::SearchByKey())
 
 ```
       public  \rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode|boolean rstoetter\cbalancedbinarytree\cBalancedBinaryTree::SearchByKey(\rstoetter\cbalancedbinarytree\typo $key)
@@ -197,7 +197,7 @@ class cMyTree extends \rstoetter\cbalancedbinarytree\cBalancedBinaryTree {
 
 
 
-* [cBalancedBinaryTree::_ClearTree()](devcBalancedBinaryTree::_ClearTree())
+* [cBalancedBinaryTree::_ClearTree()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::_ClearTree())
 
 ```
       protected  mixed rstoetter\cbalancedbinarytree\cBalancedBinaryTree::_ClearTree()
@@ -206,7 +206,7 @@ class cMyTree extends \rstoetter\cbalancedbinarytree\cBalancedBinaryTree {
 
 
 
-* [cBalancedBinaryTree::_GetAryLeftRootRight()](devcBalancedBinaryTree::_GetAryLeftRootRight())
+* [cBalancedBinaryTree::_GetAryLeftRootRight()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::_GetAryLeftRootRight())
 
 ```
       private  array rstoetter\cbalancedbinarytree\cBalancedBinaryTree::_GetAryLeftRootRight(\rstoetter\cbalancedbinarytree\cBalancedBinaryTree $tree)
@@ -215,7 +215,7 @@ class cMyTree extends \rstoetter\cbalancedbinarytree\cBalancedBinaryTree {
 
 
 
-* [cBalancedBinaryTree::_InsertNode()](devcBalancedBinaryTree::_InsertNode())
+* [cBalancedBinaryTree::_InsertNode()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::_InsertNode())
 
 ```
       protected  mixed rstoetter\cbalancedbinarytree\cBalancedBinaryTree::_InsertNode(\rstoetter\cbalancedbinarytree\type $new_node, \rstoetter\cbalancedbinarytree\type|null $root_node)
@@ -224,7 +224,7 @@ class cMyTree extends \rstoetter\cbalancedbinarytree\cBalancedBinaryTree {
 
 
 
-* [cBalancedBinaryTree::_PrintTree()](devcBalancedBinaryTree::_PrintTree())
+* [cBalancedBinaryTree::_PrintTree()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::_PrintTree())
 
 ```
       protected  string rstoetter\cbalancedbinarytree\cBalancedBinaryTree::_PrintTree(\rstoetter\cbalancedbinarytree\cBalancedBinaryTree|null $tree)
@@ -233,7 +233,7 @@ class cMyTree extends \rstoetter\cbalancedbinarytree\cBalancedBinaryTree {
 
 
 
-* [cBalancedBinaryTree::_RebalanceTree()](devcBalancedBinaryTree::_RebalanceTree())
+* [cBalancedBinaryTree::_RebalanceTree()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::_RebalanceTree())
 
 ```
       public  mixed rstoetter\cbalancedbinarytree\cBalancedBinaryTree::_RebalanceTree(\rstoetter\cbalancedbinarytree\cBalancedBinaryTree $tree)
@@ -242,7 +242,7 @@ class cMyTree extends \rstoetter\cbalancedbinarytree\cBalancedBinaryTree {
 
 
 
-* [cBalancedBinaryTree::_SearchByKey()](devcBalancedBinaryTree::_SearchByKey())
+* [cBalancedBinaryTree::_SearchByKey()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::_SearchByKey())
 
 ```
       protected  \rstoetter\cbalancedbinarytree\cBalancedBinaryTreeNode|boolean rstoetter\cbalancedbinarytree\cBalancedBinaryTree::_SearchByKey(\rstoetter\cbalancedbinarytree\type $key, \rstoetter\cbalancedbinarytree\type $tree)
@@ -251,7 +251,7 @@ class cMyTree extends \rstoetter\cbalancedbinarytree\cBalancedBinaryTree {
 
 
 
-* [cBalancedBinaryTree::__toString()](devcBalancedBinaryTree::__toString())
+* [cBalancedBinaryTree::__toString()](dev-rstoetter-cbalancedbinarytree-cBalancedBinaryTree::__toString())
 
 ```
       public  string rstoetter\cbalancedbinarytree\cBalancedBinaryTree::__toString()
